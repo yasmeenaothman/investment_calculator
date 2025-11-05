@@ -8,10 +8,7 @@ A web-based investment calculator that helps users estimate the growth of their 
 * [Demo](#demo)
 * [Features](#features)
 * [Technologies Used](#technologies-used)
-* [Installation](#installation)
 * [Usage](#usage)
-* [Project Structure](#project-structure)
-* [Contributing](#contributing)
 * [License](#license)
 
 ---
